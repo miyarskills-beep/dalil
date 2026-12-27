@@ -1,0 +1,13 @@
+:root{color-scheme:light;--mn:#010736;--dn:#0D1C42;--rb:#22396F;--cr:#FCF1D0;--sky:#0A8FE0;--soft:#F3F6FC;--line:#DDE3F0;--mut:#54607E}
+*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--dn);font:400 16px/1.7 Tajawal,sans-serif}
+header{background:var(--mn);color:#fff;padding:10px 16px;display:flex;gap:10px;align-items:center;border-bottom:4px solid var(--cr);position:sticky;top:0;z-index:3}header img{width:42px}#who{margin-inline-start:auto}
+main{max-width:900px;margin:auto;padding:14px}h2,h3{margin:.3em 0;color:var(--mn);line-height:1.4}
+.c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px;min-width:0;overflow-wrap:anywhere}
+.g{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:10px}.g .c{margin:0}
+.hero{background:linear-gradient(150deg,var(--mn),var(--rb));color:#fff;border-radius:20px;text-align:center;padding:30px 16px;margin-bottom:12px}.hero h2{color:#fff;font-size:1.9rem}.hero img{width:120px}
+button{font:700 .95rem Tajawal;border:0;border-radius:10px;padding:9px 15px;background:var(--rb);color:#fff;cursor:pointer;margin:4px 0 0 4px}button.s{background:#E7ECF7;color:var(--rb)}button.d{background:#8E2F3C;color:#fff}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--sky)}
+input,select{font:400 1rem Tajawal;width:100%;padding:9px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:#fff;color:var(--dn)}input[type=checkbox]{width:auto}label{font-weight:700;font-size:.9rem;display:block}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}nav button{white-space:nowrap;background:#fff;color:var(--rb);border:1px solid var(--line)}nav button.on{background:var(--rb);color:#fff}
+.tag{background:var(--cr);border-radius:8px;padding:0 8px;font-size:.82rem;font-weight:700;display:inline-block}.mut{color:var(--mut);font-size:.92rem}
+#msg{position:fixed;bottom:12px;inset-inline:12px;background:var(--dn);color:#fff;border-radius:12px;padding:10px;text-align:center;z-index:9}#msg:empty{display:none}
